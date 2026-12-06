@@ -1,0 +1,4 @@
+dossier,nom_fichier,succes,erreur,pourcentage_disparu,iou_recalage,rotation_deg,echelle,ratio_aire,occupation_silhouette,teinte_fond_deg,saturation_fond,valeur_fond,seuil_sat_auto,seuil_segmentation,nb_pixels_cellules,nb_pixels_fond_visible,nb_pixels_squelette,largeur_px,hauteur_px
+photos,Forme_bio_pleine.jpg,1,,0.00,0.9876,-0.7,0.5200,0.9980,0.2117,176.0,136.0,146.0,103,77,1446736,0,808162,2580,4128
+photos,Test1.jpg,1,,39.73,0.9665,-0.5,0.4836,0.9982,0.1831,178.0,138.0,172.0,84,79,1251184,497091,698955,2580,4128
+photos,Test2.jpg,1,,29.51,0.9890,-0.1,0.6568,0.9981,0.3377,112.3,94.0,163.0,54,60,2307997,681059,1289041,2580,4128
