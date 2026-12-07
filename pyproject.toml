@@ -1,19 +1,19 @@
 [project]
-name = "avatar-sol-v2"
+name = "avatar-sol"
 version = "0.1.0"
 description = "Détection des cellules biodégradables disparues sur avatars enterrés."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "customtkinter>=5.2.2",
-    "numpy>=2.4.6",
-    "opencv-python>=4.13.0.92",
-    "pillow>=12.2.0",
+    "customtkinter==6.0.0",
+    "numpy==2.5.5",
+    "opencv-python==5.1.0.95",
+    "pillow==13.0.0",
 ]
 
 [dependency-groups]
 dev = [
-    "pytest>=8.0",
+    "pytest==9.2.0",
 ]
 
 [tool.pytest.ini_options]

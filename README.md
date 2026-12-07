@@ -8,6 +8,12 @@ Détection des cellules biodégradables disparues sur les avatars de feuille.
 uv sync
 ```
 
+Sans uv, avec pip (Python 3.13 ou plus récent) :
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Utilisation
 
 ```bash
